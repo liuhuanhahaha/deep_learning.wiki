@@ -8,8 +8,7 @@ NER又称作专名识别，是自然语言处理中的一项基础任务，应�
 NER是NLP中一项基础性关键任务。从自然语言处理的流程来看，NER可以看作词法分析中未登录词识别的一种，是未登录词中数量最多、识别难度最大、对分词效果影响最大问题。同时NER也是关系抽取、事件抽取、知识图谱、机器翻译、问答系统等诸多NLP任务的基础。
 
 2.传统机器学习方法解决NER问题
-(1)
-A.HMM（Hidden Markov Model，隐马尔可夫模型）简介：
+(1)HMM（Hidden Markov Model，隐马尔可夫模型）简介：
 HMM是一个五元组（O , Q , O0，A , B）:
 
 　　O:{o1,o2,…,ot}是状态集合，也称为观测序列。
@@ -22,14 +21,19 @@ HMM是一个五元组（O , Q , O0，A , B）:
 
 　　O0是初始状态，有些还有终止状态。
 
-B.HMM应用于NER问题：
+一些HMM算法及应用：
 概率计算问题即模型评价问题——前向算法和后向算法
 学习问题即参数估计问题——Baum-Welch算法
 预测问题即解码问题——Viterbi算法
 前向算法和后向算法详情参考https://www.cnblogs.com/sddai/p/8475424.html
+
 Baum-Welch算法详情参考https://blog.csdn.net/u014688145/article/details/53046765
+
 viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
 
-
-
-7.HMM、MEMM、CRF三种模型的比较，详情参考https://www.cnblogs.com/hellochennan/p/6624509.html
+（2）MEMM（Maximum Entropy Markov Model，最大熵马尔可夫模型）简介：
+针对HMM的缺点一是其为生成模型（generative model），二是不能使用更加复杂的feature，提出了MEMM模型。
+详情参考http://wiki.swarma.net/index.php/%E6%9C%80%E5%A4%A7%E7%86%B5%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E6%A8%A1%E5%9E%8B
+ 
+（3）CRF
+（4）HMM、MEMM、CRF三种模型的比较，详情参考https://www.cnblogs.com/hellochennan/p/6624509.html
