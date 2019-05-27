@@ -27,4 +27,7 @@ Bij = P( Oi | Sj ), 1≤i≤M,1≤j≤N.
 总结：一般的，可以用λ=(A,B,π)三元组来简洁的表示一个隐马尔可夫模型。隐马尔可夫模型实际上是标准马尔可夫模型的扩展，添加了可观测状态集合和这些状态与隐含状态之间的概率关系。
 B.HMM应用于NER问题：
 即HMM的模型参数λ=(A,B,π)未知，如何调整这些参数以使观测序列O=O1O2O3…Ot的概率尽可能的大。通常使用Baum-Welch算法以及Reversed Viterbi算法解决。
-怎样调整模型参数λ=(A,B,π)，使观测序列 O=O1O2O3…Ot的概率最大？
+Baum-Welch算法详情参考https://blog.csdn.net/u014688145/article/details/53046765
+viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
+
+7.HMM、MEMM、CRF三种模型的比较，详情参考https://www.cnblogs.com/hellochennan/p/6624509.html
