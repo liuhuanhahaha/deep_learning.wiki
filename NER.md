@@ -7,6 +7,7 @@
 NER是NLP中一项基础性关键任务。从自然语言处理的流程来看，NER可以看作词法分析中未登录词识别的一种，是未登录词中数量最多、识别难度最大、对分词效果影响最大问题。同时NER也是关系抽取、事件抽取、知识图谱、机器翻译、问答系统等诸多NLP任务的基础。
 
 （目前NER问题主要看成序列标注问题）
+了解NER的发展可以参考https://www.cnblogs.com/robert-dlut/p/6847401.html
 
 2.传统机器学习方法解决NER问题： 首先应对马尔可夫假设有一个地方简单的了解：markov假设是指在t状态的y只与t-1状态有关，与之前所有的状态无关。 还想对markov相关的一些了解可查看：https://baike.baidu.com/item/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E9%93%BE/6171383?fr=aladdin
 
@@ -35,3 +36,8 @@ viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
 （4）HMM、MEMM、CRF三种模型的比较，详情参考https://www.cnblogs.com/hellochennan/p/6624509.html
 
 3.在原有的CRF中加入神经网络：
+（1）RNN+CRF
+
+（2）CNN+CRF
+
+（3）BILSTM+CRF详情参考https://blog.csdn.net/scotfield_msn/article/details/60339415
