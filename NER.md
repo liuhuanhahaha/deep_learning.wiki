@@ -9,7 +9,7 @@ NER是NLP中一项基础性关键任务。从自然语言处理的流程来看�
 （目前NER问题主要看成序列标注问题）
 了解NER的发展可以参考https://www.cnblogs.com/robert-dlut/p/6847401.html
 
-2.传统机器学习方法解决NER问题： 首先应对马尔可夫假设有一个地方简单的了解：markov假设是指在t状态的y只与t-1状态有关，与之前所有的状态无关。 还想对markov相关的一些了解可查看：https://baike.baidu.com/item/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E9%93%BE/6171383?fr=aladdin
+2.传统机器学习方法解决NER问题： 想对markov相关的一些了解可查看：https://baike.baidu.com/item/%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E9%93%BE/6171383?fr=aladdin
 
 (1)HMM（Hidden Markov Model，隐马尔可夫模型）简介： HMM是一个五元组（O , Q , O0，A , B）:
 
