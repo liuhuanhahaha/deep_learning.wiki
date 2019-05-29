@@ -41,3 +41,14 @@ viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
 （2）CNN+CRF
 
 （3）BILSTM+CRF详情参考https://blog.csdn.net/scotfield_msn/article/details/60339415
+4.近现代的NER解决方法：
+（1）AM（Attention model，注意力模型）简介：
+模拟人脑的注意力模型，对对象的关注并不是均衡的，而是有一定的权重比例。
+
+AM模型及其变种：soft AM（主要用于文本处理，在求注意力分配概率分布的时候，对于输入句子X中任意一个单词都给出个概率，是个概率分布。）、hard AM（主要用于图像处理，直接从输入句子里面找到某个特定的单词，然后把目标句子单词和这个单词对齐，而其它输入句子中的单词硬性地认为对齐概率为0）、Global AM（其实就是soft AM，Decoder的过程中，每一个时间步的Context vector需要计算Encoder中每一个单词的注意力权重，然后加权得到）、Local AM（首先找到一个对其位置，然后在对其位置左右一个窗口内来计算注意力权重，最终加权得到Context vector）等。
+
+四种注意力变体：加性注意力（additive attention）、乘法注意力（multiplicative attention）、自注意力（self attention）、关键值注意力（key-value attention）。
+
+详情参考：https://blog.csdn.net/mpk_no1/article/details/72862348和https://www.cnblogs.com/fxjwind/p/9155789.html和https://www.cnblogs.com/robert-dlut/p/6847401.html
+5.总结
+https://images2015.cnblogs.com/blog/670089/201705/670089-20170512215638238-1004917078.png
