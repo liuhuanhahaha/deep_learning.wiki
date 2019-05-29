@@ -50,5 +50,6 @@ AM模型及其变种：soft AM（主要用于文本处理，在求注意力分�
 四种注意力变体：加性注意力（additive attention）、乘法注意力（multiplicative attention）、自注意力（self attention）、关键值注意力（key-value attention）。
 
 详情参考：https://blog.csdn.net/mpk_no1/article/details/72862348和https://www.cnblogs.com/fxjwind/p/9155789.html和https://www.cnblogs.com/robert-dlut/p/6847401.html
+
 5.总结
 https://images2015.cnblogs.com/blog/670089/201705/670089-20170512215638238-1004917078.png
