@@ -36,11 +36,15 @@ viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
 （4）HMM、MEMM、CRF三种模型的比较，详情参考https://www.cnblogs.com/hellochennan/p/6624509.html
 
 3.在原有的CRF中加入神经网络：
+
 （1）RNN+CRF
 
 （2）CNN+CRF
 
-（3）BILSTM+CRF详情参考https://blog.csdn.net/scotfield_msn/article/details/60339415
+（3）BILSTM+CRF
+
+详情参考https://blog.csdn.net/scotfield_msn/article/details/60339415
+
 4.近现代的NER解决方法：
 （1）AM（Attention model，注意力模型）简介：
 模拟人脑的注意力模型，对对象的关注并不是均衡的，而是有一定的权重比例。
@@ -51,5 +55,10 @@ AM模型及其变种：soft AM（主要用于文本处理，在求注意力分�
 
 详情参考：https://blog.csdn.net/mpk_no1/article/details/72862348和https://www.cnblogs.com/fxjwind/p/9155789.html和https://www.cnblogs.com/robert-dlut/p/6847401.html
 
+（2）数据标注用于NER问题可以大幅度提高NER的效果。
+
 5.总结
+
+目前将神经网络与 CRF 模型相结合的 NN/CNN/RNN-CRF 模型成为了目前 NER 的主流模型，相比CNN，RNN使用应更为广泛一点。
 https://images2015.cnblogs.com/blog/670089/201705/670089-20170512215638238-1004917078.png
+
