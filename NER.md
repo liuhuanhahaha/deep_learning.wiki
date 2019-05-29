@@ -29,7 +29,14 @@ Baum-Welch算法详情参考https://blog.csdn.net/u014688145/article/details/530
 
 viterbi算法详情参考https://www.cnblogs.com/Denise-hzf/p/6612212.html
 
-（2）MEMM（Maximum Entropy Markov Model，最大熵马尔可夫模型）简介： 针对HMM的缺点一是其为生成模型（generative model），二是不能使用更加复杂的feature，提出了MEMM模型。 详情参考http://wiki.swarma.net/index.php/%E6%9C%80%E5%A4%A7%E7%86%B5%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E6%A8%A1%E5%9E%8B
+（2）MEMM（Maximum Entropy Markov Model，最大熵马尔可夫模型）简介： 针对HMM的缺点一是其为生成模型（generative model），二是不能使用更加复杂的feature，提出了MEMM模型。
+
+优势与局限：
+隐马尔可夫模型因为其严格的观测独立性假设，对于具有多个互相作用的观测状态组合以及中长范围的元素依赖的数据环境识别特征的能力有限，而最大熵模型特征选择灵活，且不需要额外的独立性假设或内在约束。
+隐马尔可夫是生成模型，学习的是联合概率，必须列举所有观察序列的可能值，而最大熵马尔可夫模型可以在不完整信息下有推导出未知数据的能力来。
+最大熵马尔可夫模型本质是有向概率图模型，即每个y_i只依赖于x_i，并且每个component(y_i, y_{i-1}, x_i)(特征组合)之间是独立且做局部归一，可能存在label bias(标记偏置)的问题(概率很低)。
+
+ 详情参考http://wiki.swarma.net/index.php/%E6%9C%80%E5%A4%A7%E7%86%B5%E9%A9%AC%E5%B0%94%E5%8F%AF%E5%A4%AB%E6%A8%A1%E5%9E%8B
 
 （3）CRF（conditional random field ，条件随机场）简介： 条件随机场（conditional random field，简称 CRF），是一种鉴别式机率模型，是随机场的一种，常用于标注或分析序列资料，如自然语言文字或是生物序列。 如同马尔可夫随机场，条件随机场为无向性之图模型，图中的顶点代表随机变量，顶点间的连线代表随机变量间的相依关系，在条件随机场当中，随机变量 Y 的分布为条件机率，给定的观察值则为随机变量 X。原则上，条件随机场的图模型布局是可以任意给定的，一般常用的布局是链接式的架构，链接式架构不论在训练（training）、推论（inference）、或是解码（decoding）上，都存在有效率的算法可供演算。 条件随机场跟隐马尔可夫模型常被一起提及，条件随机场对于输入和输出的机率分布，没有如隐马尔可夫模型那般强烈的假设存在。 线性链条件随机场应用于标注问题是由Lafferty等人与2001年提出的。 详情参考https://www.jiqizhixin.com/articles/2018-05-23-3
 
